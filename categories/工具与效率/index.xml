@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>工具与效率 on 溪山未尽</title><link>https://puwei-git.github.io/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%95%88%E7%8E%87/</link><description>Recent content in 工具与效率 on 溪山未尽</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Fri, 24 Jan 2025 00:19:48 +0800</lastBuildDate><atom:link href="https://puwei-git.github.io/categories/%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%95%88%E7%8E%87/index.xml" rel="self" type="application/rss+xml"/><item><title>conda&amp;pip 常用命令</title><link>https://puwei-git.github.io/posts/conda--pip-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</link><pubDate>Fri, 24 Jan 2025 00:19:48 +0800</pubDate><guid>https://puwei-git.github.io/posts/conda--pip-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</guid><description>&lt;h2 id="conda-常用命令">conda 常用命令&lt;/h2>
+&lt;ul>
+&lt;li>什么是虚拟环境
+它是一个虚拟化，从电脑独立开辟出来的环境。通俗的来讲，虚拟环境就是借助虚拟机docker来把一部分内容独立出来，我们把这部分独立出来的东西称作“容器”，在这个容器中，我们可以只安装我们需要的依赖包，各个容器之间互相隔离，互不影响。&lt;/li>
+&lt;li>为什么要创建虚拟环境
+在实际项目开发中，我们通常会根据自己的需求去下载各种相应的框架库，但是可能每个项目使用的框架库并不一样，或使用框架的版本不一样，这样需要我们根据需求不断的更新或卸载相应的库。直接对我们的python环境操作会让我们的开发环境和项目造成很多不必要的麻烦，管理也相当混乱。&lt;/li>
+&lt;li>创建虚拟环境
+conda create -n &amp;lt;env_name&amp;gt; python=3.8
+同时安装必要的包：
+conda create -n &amp;lt;env_name&amp;gt; numpy matplotlib python=3.8&lt;/li>
+&lt;li>复制虚拟环境
+conda create -n &amp;lt;new_env_name&amp;gt; &amp;ndash;clone &amp;lt;env_name&amp;gt;&lt;/li>
+&lt;li>安装相应包（只为当前激活的环境）
+conda install name&lt;/li>
+&lt;li>临时换源快速安装
+conda install name=0.0.0 -c &lt;a href="https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/linux-64/">https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/linux-64/&lt;/a>&lt;/li>
+&lt;li>激活虚拟环境
+source activate &amp;lt;env_name&amp;gt;
+可能遇到问题：bash: activate: 没有那个文件或目录
+解决方法：添加环境变量：export PATH=&amp;quot;~/anaconda3/bin:$PATH&amp;quot;&lt;/li>
+&lt;li>退出虚拟环境
+conda deactivate &amp;lt;env_name&amp;gt;&lt;/li>
+&lt;li>退出当前虚拟环境
+conda deactivate&lt;/li>
+&lt;li>查看虚拟环境
+conda env list&lt;/li>
+&lt;li>删除虚拟环境
+conda remove -n &amp;lt;env_name&amp;gt; &amp;ndash;all&lt;/li>
+&lt;li>pip 使用
+创建虚拟环境后如果直接用pip安装python包，默认会使用全局pip，所以pip安装的包会对所有环境生效。如果要安装只对某个虚拟环境生效的python包，
+&lt;ul>
+&lt;li>制定虚拟环境名称：conda install -n &amp;lt;env_name&amp;gt; tensorflow-gpu=1.2.1&lt;/li>
+&lt;li>也可以在创建虚拟环境的时候指定pip只对当前环境生效（https://stackoverflow.com/questions/20928566/conda-installing-local-development-package-into-single-conda-environment%EF%BC%89%EF%BC%9A）&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>pip / conda 导出和安装环境组件 requirements.txt
+&lt;a href="https://www.cnblogs.com/maxiaodoubao/p/10605850.html">https://www.cnblogs.com/maxiaodoubao/p/10605850.html&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h2 id="conda设置默认虚拟环境">conda设置默认虚拟环境&lt;/h2>
+&lt;p>输入：vim ~/.bashrc
+在最后一行添加：conda activate &amp;lt;env_name&amp;gt;
+其中，&amp;lt;env_name&amp;gt;为你需要设置的默认启动虚拟环境名称&lt;/p></description></item><item><title>hugo常用命令</title><link>https://puwei-git.github.io/posts/hugo%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</link><pubDate>Thu, 23 Jan 2025 23:00:01 +0800</pubDate><guid>https://puwei-git.github.io/posts/hugo%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</guid><description>&lt;h3 id="hugo安装">hugo安装&lt;/h3>
+&lt;h4 id="下载">下载&lt;/h4>
+&lt;p>安装地址：&lt;a href="https://github.com/gohugoio/hugo/releases">https://github.com/gohugoio/hugo/releases&lt;/a>&lt;/p>
+&lt;p>建议安装extended版本 有些主题需要在该版本下运行：&lt;a href="https://github.com/gohugoio/hugo/releases/download/v0.140.2/hugo_extended_0.140.2_windows-amd64.zip">hugo_extended_0.140.2_windows-amd64.zip&lt;/a>&lt;/p>
+&lt;h4 id="配置环境">配置环境&lt;/h4>
+&lt;p>创建一个名为Hugo的文件夹，其下新建bin文件夹，将解压的hugo.exe文件放入bin目录下。&lt;/p></description></item><item><title>markdown基本语法</title><link>https://puwei-git.github.io/posts/markdown%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/</link><pubDate>Mon, 20 Jan 2025 17:14:30 +0800</pubDate><guid>https://puwei-git.github.io/posts/markdown%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/</guid><description>&lt;h2 id="语法速查">语法速查&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th style="text-align: center">功能&lt;/th>
+ &lt;th style="text-align: center">markdown语法&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td style="text-align: center">标题&lt;/td>
+ &lt;td style="text-align: center"># h1&lt;br>## h2&lt;br>### h3&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">粗体&lt;/td>
+ &lt;td style="text-align: center">&lt;code>**加粗**&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">斜体&lt;/td>
+ &lt;td style="text-align: center">&lt;code>*斜体*&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">引用块&lt;/td>
+ &lt;td style="text-align: center">&amp;gt; 引用块&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">有序列表&lt;/td>
+ &lt;td style="text-align: center">1.第一项&lt;br>2.第二项&lt;br>3.第三项&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">无序列表&lt;/td>
+ &lt;td style="text-align: center">- 第一项&lt;br>- 第二项&lt;br>- 第三项&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">代码&lt;/td>
+ &lt;td style="text-align: center">`代码`&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">分割线&lt;/td>
+ &lt;td style="text-align: center">&lt;code>---&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">链接&lt;/td>
+ &lt;td style="text-align: center">&lt;code>[标题](https://www.biaoti.com)&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">图片&lt;/td>
+ &lt;td style="text-align: center">&lt;code>![图片](图片.jpg)&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="标题语法">标题语法&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th style="text-align: center">功能&lt;/th>
+ &lt;th style="text-align: center">markdown语法&lt;/th>
+ &lt;th style="text-align: center">预览效果&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td style="text-align: center">一级标题&lt;/td>
+ &lt;td style="text-align: center">&lt;code># Heading level 1&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;h1>Heading level 1&lt;/h1>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">二级标题&lt;/td>
+ &lt;td style="text-align: center">&lt;code>## Heading level 2&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;h2>Heading level 2&lt;/h2>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">三级标题&lt;/td>
+ &lt;td style="text-align: center">&lt;code>### Heading level 3&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;h3>Heading level 3&lt;/h3>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">四级标题&lt;/td>
+ &lt;td style="text-align: center">&lt;code>#### Heading level 4&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;h4>Heading level 4&lt;/h4>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">五级标题&lt;/td>
+ &lt;td style="text-align: center">&lt;code>##### Heading level 5&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;h5>Heading level 5&lt;/h5>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">六级标题&lt;/td>
+ &lt;td style="text-align: center">&lt;code>###### Heading level 6&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;h6>Heading level 6&lt;/h6>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="表格对齐">表格对齐&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th style="text-align: center">表格对齐语法&lt;/th>
+ &lt;th style="text-align: left">左对齐&lt;/th>
+ &lt;th style="text-align: center">居中对齐&lt;/th>
+ &lt;th style="text-align: right">右对齐&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td style="text-align: center">markdown语法&lt;/td>
+ &lt;td style="text-align: left">&lt;code>:-----&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;code>:-----:&lt;/code>&lt;/td>
+ &lt;td style="text-align: right">&lt;code>-----:&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">对齐效果&lt;/td>
+ &lt;td style="text-align: left">左对齐&lt;/td>
+ &lt;td style="text-align: center">居中对齐&lt;/td>
+ &lt;td style="text-align: right">右对齐&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="文本语法">文本语法&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th style="text-align: center">功能&lt;/th>
+ &lt;th style="text-align: center">markdown语法&lt;/th>
+ &lt;th style="text-align: center">预览效果&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td style="text-align: center">加粗&lt;/td>
+ &lt;td style="text-align: center">&lt;code>**加粗**&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;strong>加粗&lt;/strong>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">斜体&lt;/td>
+ &lt;td style="text-align: center">&lt;code>*斜体*&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;em>斜体&lt;/em>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">删除线&lt;/td>
+ &lt;td style="text-align: center">&lt;code>~~删除线~~&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;del>删除线&lt;/del>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">行内代码&lt;/td>
+ &lt;td style="text-align: center">`hello world`&lt;/td>
+ &lt;td style="text-align: center">&lt;code>hello world&lt;/code>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">下划线&lt;/td>
+ &lt;td style="text-align: center">&lt;code>&amp;lt;u&amp;gt;下划线&amp;lt;/u&amp;gt;&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;u>下划线&lt;/u>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">下划线(仅此主题)&lt;/td>
+ &lt;td style="text-align: center">&lt;code>*_下划线*&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;em>_下划线&lt;/em>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">高亮(仅此主题)&lt;/td>
+ &lt;td style="text-align: center">&lt;code>*=高亮*&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;em>=高亮&lt;/em>&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td style="text-align: center">超链接&lt;/td>
+ &lt;td style="text-align: center">&lt;code>[超链接显示名](超链接地址 &amp;quot;超链接title&amp;quot;)&lt;/code>&lt;/td>
+ &lt;td style="text-align: center">&lt;a href="https://example.com/" title="超链接title">超链接显示名&lt;/a>&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="转义字符">转义字符&lt;/h2>
+&lt;p>在字符前面添加反斜杠字符 \ 。&lt;/p></description></item></channel></rss>
