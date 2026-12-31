@@ -1,9 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>溪山未尽</title><link>https://puwei-git.github.io/</link><description>Recent content on 溪山未尽</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://puwei-git.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>博客搭建过程参考（二）——从落木庭到溪山未尽</title><link>https://puwei-git.github.io/posts/xishan-weijin/</link><pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate><guid>https://puwei-git.github.io/posts/xishan-weijin/</guid><description>&lt;p>这应该是26年除了科研之外干的最后一件事了。&lt;/p>
-&lt;p>刚刚翻了一下&lt;a href="https://puwei-git.github.io/wiki/index.html#%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E8%BF%87%E7%A8%8B%E5%8F%82%E8%80%83%E5%BE%85%E6%95%B4%E7%90%86">一箩筐里面的博客搭建过程参考&lt;/a>，发现当时给自己留了这么一行字。&lt;/p>
-&lt;blockquote>
-&lt;p>待添加：背景音乐、博客搬家、主题优化（字体颜色大小等）、代码复制。。。&lt;/p>
-&lt;/blockquote>
-&lt;p>字体颜色大小等，这个&lt;strong>等&lt;/strong>字用得很好，基本上把整个网页都改了一遍。。。&lt;/p></description></item><item><title>conda&amp;pip 常用命令</title><link>https://puwei-git.github.io/posts/conda--pip-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</link><pubDate>Fri, 24 Jan 2025 00:19:48 +0800</pubDate><guid>https://puwei-git.github.io/posts/conda--pip-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</guid><description>&lt;h2 id="conda-常用命令">conda 常用命令&lt;/h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>溪山未尽</title><link>https://puwei-git.github.io/</link><description>Recent content on 溪山未尽</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate><atom:link href="https://puwei-git.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>博客搭建过程参考——从落木庭到溪山未尽</title><link>https://puwei-git.github.io/posts/xishan-weijin/</link><pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate><guid>https://puwei-git.github.io/posts/xishan-weijin/</guid><description>&lt;p>这应该是26年除了科研之外干的最后一件事了。&lt;/p>
+&lt;p>之前搭博客的时候，怕以后换了电脑不知道怎么弄，就把当时参考的几个网页放在了一箩筐里面，起了个标题叫“博客搭建过程参考（待整理）”。&lt;/p></description></item><item><title>conda&amp;pip 常用命令</title><link>https://puwei-git.github.io/posts/conda--pip-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</link><pubDate>Fri, 24 Jan 2025 00:19:48 +0800</pubDate><guid>https://puwei-git.github.io/posts/conda--pip-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/</guid><description>&lt;h2 id="conda-常用命令">conda 常用命令&lt;/h2>
 &lt;ul>
 &lt;li>什么是虚拟环境
 它是一个虚拟化，从电脑独立开辟出来的环境。通俗的来讲，虚拟环境就是借助虚拟机docker来把一部分内容独立出来，我们把这部分独立出来的东西称作“容器”，在这个容器中，我们可以只安装我们需要的依赖包，各个容器之间互相隔离，互不影响。&lt;/li>
@@ -220,20 +216,17 @@ conda remove -n &amp;lt;env_name&amp;gt; &amp;ndash;all&lt;/li>
  &lt;/tbody>
 &lt;/table>
 &lt;h2 id="转义字符">转义字符&lt;/h2>
-&lt;p>在字符前面添加反斜杠字符 \ 。&lt;/p></description></item><item><title>一箩筐</title><link>https://puwei-git.github.io/wiki/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate><guid>https://puwei-git.github.io/wiki/</guid><description>&lt;h3 id="博客搭建过程参考待整理">博客搭建过程参考（待整理）&lt;/h3>
-&lt;ul>
-&lt;li>主题：&lt;a href="https://github.com/loveminimal/hugo-theme-virgo">virgo&lt;/a>&lt;/li>
-&lt;li>B站视频：&lt;a href="https://www.bilibili.com/video/BV1H5CiYHEQR">陈三月Jules&lt;/a>&lt;/li>
-&lt;li>github部署：
--配置：&lt;a href="https://aituyaa.com/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-hugo-theme-virgo-%E4%B8%BB%E9%A2%98/">virgo作者博客&lt;/a>&lt;/li>
-&lt;li>图床：smms，&lt;a href="https://blog.csdn.net/m0_56311797/article/details/134598968">配置&lt;/a>&lt;/li>
-&lt;li>obdidian侧：&lt;a href="https://blog.csdn.net/gitblog_00893/article/details/141238667">配置&lt;/a>
-obsidian + picgo 报错 upload failed, check dev console，直接下载最新版picgo重新安装配置就可以正常使用了&lt;/li>
-&lt;li>写文章：obsidian&lt;/li>
-&lt;li>待添加：背景音乐、博客搬家、主题优化（字体颜色大小等）、代码复制。。。&lt;/li>
-&lt;/ul>
-&lt;h4 id="将网站收录到googlebaidu失败">将网站收录到Google，baidu（失败）&lt;/h4>
-&lt;p>谷歌收录网站：&lt;a href="https://search.google.com/search-console/">https://search.google.com/search-console/&lt;/a>，在&lt;strong>网页前缀模块&lt;/strong>里面输入自己网页地址，点击继续。&lt;/p></description></item><item><title>再回首</title><link>https://puwei-git.github.io/about/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate><guid>https://puwei-git.github.io/about/</guid><description>&lt;center>&lt;strong>拾起旧时光的几片落叶，&lt;/strong>&lt;/center>
+&lt;p>在字符前面添加反斜杠字符 \ 。&lt;/p></description></item><item><title>一箩筐</title><link>https://puwei-git.github.io/wiki/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate><guid>https://puwei-git.github.io/wiki/</guid><description>&lt;h3 id="pytorch-问题笔记">Pytorch 问题笔记&lt;/h3>
+&lt;h4 id="pytorch中的一维数组">pytorch中的一维数组&lt;/h4>
+&lt;p>在显示形式上面是行向量，但在具体代码计算中默认为列向量。&lt;/p>
+&lt;h3 id="wsl2-问题笔记">WSL2 问题笔记&lt;/h3>
+&lt;p>进入你的环境：&lt;/p>
+&lt;pre tabindex="0">&lt;code>conda activate env_name
+&lt;/code>&lt;/pre>&lt;p>安装jupyter notebook：&lt;/p>
+&lt;pre tabindex="0">&lt;code>conda install jupyter notebook -y -c https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/linux-64/
+&lt;/code>&lt;/pre>&lt;p>启动：&lt;/p>
+&lt;pre tabindex="0">&lt;code>jupyter notebook
+&lt;/code>&lt;/pre>&lt;p>在 Windows 浏览器中打开 Jupyter Notebook 启动时显示的本机地址。链接中可能包含访问令牌，请勿转发，也不要把完整链接或带有令牌的截图写入公开笔记。&lt;/p></description></item><item><title>再回首</title><link>https://puwei-git.github.io/about/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate><guid>https://puwei-git.github.io/about/</guid><description>&lt;center>&lt;strong>拾起旧时光的几片落叶，&lt;/strong>&lt;/center>
 &lt;center>&lt;strong>每一片都承载着岁月的痕迹。&lt;/strong>&lt;/center>
 &lt;center>&lt;strong>它们静静地躺在记忆的角落，&lt;/strong>&lt;/center>
 &lt;center>&lt;strong>等待某一天被重新唤醒。&lt;/strong>&lt;/center></description></item><item><title>蓝牙突然无法启动，无法连接（ubuntu 22.04）</title><link>https://puwei-git.github.io/posts/%E8%93%9D%E7%89%99%E7%AA%81%E7%84%B6%E6%97%A0%E6%B3%95%E5%90%AF%E5%8A%A8%E6%97%A0%E6%B3%95%E8%BF%9E%E6%8E%A5ubuntu-22.04/</link><pubDate>Fri, 24 May 2024 09:44:26 +0800</pubDate><guid>https://puwei-git.github.io/posts/%E8%93%9D%E7%89%99%E7%AA%81%E7%84%B6%E6%97%A0%E6%B3%95%E5%90%AF%E5%8A%A8%E6%97%A0%E6%B3%95%E8%BF%9E%E6%8E%A5ubuntu-22.04/</guid><description>&lt;h3 id="问题描述">问题描述&lt;/h3>
